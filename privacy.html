@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — hijuk_api</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+         font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+               "Helvetica Neue", "Apple SD Gothic Neo", sans-serif; }
+  h1 { font-size: 1.65rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; border-bottom: 1px solid #8883; padding-bottom: .3rem; }
+  .meta { color: #7a7a7a; font-size: .9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: .75rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #8884; padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  th { background: #8881; }
+  code { background: #8882; padding: .1rem .35rem; border-radius: 3px; font-size: .9em; }
+  .en { margin-top: 4rem; padding-top: 2rem; border-top: 2px solid #8884; }
+</style>
+</head>
+<body>
+
+<h1>개인정보처리방침</h1>
+<p class="meta">애플리케이션: <strong>hijuk_api</strong> · 최종 수정일: 2026-08-17</p>
+
+<p>본 방침은 <strong>hijuk_api</strong>(이하 "본 앱")가 Meta 플랫폼(Instagram)에서 취득하는
+정보를 어떻게 수집·이용·보관·파기하는지 설명합니다. 본 앱은 <strong>운영자 본인이 소유한
+Instagram 프로페셔널 계정 한 개를 관리할 목적으로만</strong> 사용되는 비공개 도구이며,
+제3자에게 서비스로 제공되지 않습니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+<p>본 앱은 Instagram Graph API를 통해 다음 정보에 접근합니다.</p>
+<table>
+  <tr><th>항목</th><th>내용</th><th>취득 권한</th></tr>
+  <tr><td>계정 기본 정보</td><td>운영자 계정의 사용자명, 계정 ID, 계정 유형, 게시물 수</td><td><code>instagram_business_basic</code></td></tr>
+  <tr><td>게시물 메타데이터</td><td>게시물 ID, 캡션, 발행 시각, 좋아요·댓글 수, 퍼머링크</td><td><code>instagram_business_basic</code></td></tr>
+  <tr><td>댓글</td><td>운영자 게시물에 달린 댓글의 작성자 사용자명, 본문, 작성 시각</td><td><code>instagram_business_manage_comments</code></td></tr>
+  <tr><td>다이렉트 메시지</td><td>운영자 계정과 주고받은 메시지 본문 및 발신자 식별자(IGSID)</td><td><code>instagram_business_manage_messages</code></td></tr>
+  <tr><td>팔로우 관계</td><td>대화 상대가 운영자 계정을 팔로우하는지 여부</td><td><code>instagram_business_manage_messages</code></td></tr>
+</table>
+<p>본 앱은 비밀번호, 결제 정보, 위치 정보, 연락처를 수집하지 않습니다.</p>
+
+<h2>2. 이용 목적</h2>
+<ul>
+  <li>운영자 게시물에 달린 댓글의 확인 및 응대(답글·숨김 처리)</li>
+  <li>특정 키워드가 포함된 댓글 작성자에게 안내 메시지 자동 발송</li>
+  <li>안내 메시지 수신자의 팔로우 여부 확인 후 요청 자료 전달</li>
+</ul>
+<p>수집한 정보는 위 목적 외에 사용되지 않으며, 광고·프로파일링·판매·모델 학습에 이용하지 않습니다.</p>
+
+<h2>3. 보관 및 파기</h2>
+<ul>
+  <li>데이터는 운영자 개인 컴퓨터의 로컬 저장소에만 보관되며, 외부 서버로 전송되지 않습니다.</li>
+  <li>중복 발송 방지를 위한 최소 식별자(댓글 ID, 발신자 ID, 처리 시각)만 보관합니다.</li>
+  <li>보관 기간은 <strong>최대 90일</strong>이며, 기간 경과 시 자동 삭제됩니다.</li>
+  <li>운영자가 Instagram 계정 연결을 해제하면 관련 데이터는 즉시 파기됩니다.</li>
+</ul>
+
+<h2>4. 제3자 제공</h2>
+<p>본 앱은 수집한 정보를 어떠한 제3자에게도 제공·판매·공유하지 않습니다.
+데이터 처리를 위탁하는 외부 업체가 없습니다.</p>
+
+<h2>5. 이용자의 권리</h2>
+<p>본 앱을 통해 정보가 처리된 이용자(댓글 작성자 및 메시지 발신자)는 언제든지 자신의 정보에 대한
+열람·정정·삭제를 요청할 수 있습니다. 요청 방법은
+<a href="./data-deletion.html">데이터 삭제 안내</a> 페이지를 참고하시기 바랍니다.
+요청은 접수 후 <strong>7일 이내</strong>에 처리됩니다.</p>
+
+<h2>6. 문의처</h2>
+<p>개인정보 관련 문의: <strong>[연락처 이메일을 입력하세요]</strong></p>
+
+<h2>7. 변경 고지</h2>
+<p>본 방침이 변경되는 경우 이 페이지에 수정일과 함께 게시합니다.</p>
+
+<div class="en">
+<h1>Privacy Policy (English)</h1>
+<p class="meta">Application: <strong>hijuk_api</strong> · Last updated: 2026-08-17</p>
+
+<p><strong>hijuk_api</strong> is a private, self-operated tool used solely to manage a single
+Instagram professional account owned by its operator. It is not offered as a service to any
+third party or client.</p>
+
+<h2>Data We Access</h2>
+<p>Via the Instagram Graph API: account profile (username, ID, account type, media count);
+media metadata (ID, caption, timestamp, like and comment counts, permalink); comments on the
+operator's own media (commenter username, text, timestamp); direct messages exchanged with the
+operator's account (message text, sender IGSID); and whether a conversation participant follows
+the operator's account. We do not collect passwords, payment details, location, or contacts.</p>
+
+<h2>How We Use It</h2>
+<p>To review and respond to comments on the operator's own posts, to send an informational
+direct message to people who comment a specific keyword, and to confirm follow status before
+delivering requested material. The data is never used for advertising, profiling, resale, or
+model training.</p>
+
+<h2>Storage and Retention</h2>
+<p>All data is stored locally on the operator's personal computer and is never transmitted to
+an external server. Only minimal identifiers required to prevent duplicate messaging are kept.
+Retention is <strong>90 days maximum</strong>, after which data is deleted automatically. Data
+is destroyed immediately if the Instagram account is disconnected from the app.</p>
+
+<h2>Third-Party Sharing</h2>
+<p>We do not sell, share, or otherwise disclose any collected information to third parties.
+No external processors are used.</p>
+
+<h2>Your Rights</h2>
+<p>Anyone whose data was processed may request access, correction, or deletion at any time.
+See the <a href="./data-deletion.html">Data Deletion Instructions</a>. Requests are honored
+within <strong>7 days</strong>.</p>
+
+<h2>Contact</h2>
+<p><strong>[enter contact email]</strong></p>
+</div>
+
+</body>
+</html>
